@@ -1,0 +1,22 @@
+RTL8367RB-VB support for the Rockchip Linux 4.19 kernel
+
+Source files realtek.h, realtek-smi.c, realtek-mdio.c and rtl8365mb.c
+originate from Linux v6.1:
+https://github.com/torvalds/linux/tree/v6.1/drivers/net/dsa/realtek
+
+The RTL8_4 tag format follows Linux v6.1 net/dsa/tag_rtl8_4.c,
+adapted to the Linux 4.19 tagger interface.
+
+The backport uses the 4.19 DSA allocation, phylink and tagger interfaces.
+Port counters are available through ethtool -S. Newer ethtool statistics
+callbacks and alternate tag protocol selection are omitted.
+
+This board uses GPIO SMI on GPIO4_B6 and GPIO4_B7, RGMII EXT1/CPU
+port 6, and physical ports 0 through 4 as lan1 through lan5.
+The SMI platform driver registers at late init after the I/O domain setup.
+The switch interrupt pin is unconnected, so PHY state uses polling.
+
+Ports start isolated toward the CPU. There is no hardware bridge or VLAN
+offload in this backport. Configure Linux networking on the lan interfaces.
+RGMII delays require packet testing with cables before production use.
+

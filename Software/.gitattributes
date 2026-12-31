@@ -1,0 +1,3 @@
+* text eol=lf
+sdk-overlay/** text eol=lf
+sdk-overlay/** whitespace=-trailing-space,-blank-at-eof

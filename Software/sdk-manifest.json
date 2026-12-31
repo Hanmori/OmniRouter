@@ -1,0 +1,297 @@
+{
+  "format_version": 1,
+  "board": "RK3566 Soft Route V1, VCCIO6 hardware modified to 3.3V",
+  "created_utc": "2026-12-31T08:58:29.014841+00:00",
+  "projects": [
+    {
+      "path": "kernel",
+      "revision": "37f70a925306aa41b4036e79715792292c3e6ab0"
+    },
+    {
+      "path": "u-boot",
+      "revision": "da258a0dff9554c63ff375eab6e146aecdcaa06b"
+    },
+    {
+      "path": "buildroot",
+      "revision": "f9b586515548d453d36e457a727f6751712c796e"
+    },
+    {
+      "path": "external/rkscript",
+      "revision": "c48503e6ceddb7863a23b3e496a3d90d8a3491ca"
+    },
+    {
+      "path": "device/rockchip",
+      "revision": "b0834021126fd96e37f6031e86ffc0508b9ac099"
+    },
+    {
+      "path": "rkbin",
+      "revision": "a372496bfc133839ab9d940d1f577dd0b89a3fc8"
+    }
+  ],
+  "files": [
+    {
+      "path": "kernel/arch/arm64/boot/dts/rockchip/tspi-rk3566-user-v10-linux.dts",
+      "base_sha256": "bb84e3fc4b7f2b7ee3f979e9763cc8ef30677b103294aa6173e55c8c1e92a398",
+      "sha256": "f32bb44735f56dd6918a595aa632d2342f595842ba08866d07a20c64fbcf1309",
+      "mode": 493
+    },
+    {
+      "path": "kernel/arch/arm64/configs/rk3566-rtl8125.config",
+      "base_sha256": null,
+      "sha256": "195a34994eacee8a7eb21967233ea3ae972c111f7110c8b65ade682cac1f3a06",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/Kconfig",
+      "base_sha256": "5b460a68bb8802d59662b2c759392d706c722fbc3c232db43a1ad5dbcffff618",
+      "sha256": "1134b839a1cf43dd76ac589027bb57aac7dbfa8957a54e2152730e293a963ea7",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/Makefile",
+      "base_sha256": "ce18d24a90fd88a121578c56aa467dcfa734832c0a146a57745973cc3f85db36",
+      "sha256": "e0d0e803998b0de3fd8f915a953308697cbdec54d34009ca20777e0405a341a6",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/Makefile",
+      "base_sha256": null,
+      "sha256": "7c3d658e86edaade7cecb787f70ecb5c79c936b87bdff39f21ba04a3c086c36e",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/README",
+      "base_sha256": null,
+      "sha256": "d9717f1b32971b1805fb0dfff5873da074c0c9f83de1c1e7362d3624c9f62da4",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/realtek-mdio.c",
+      "base_sha256": null,
+      "sha256": "5f7199c6180d2a50f866bf6a9908f1726ab76f1112e3e01a5a4b56f09a97f425",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/realtek-smi.c",
+      "base_sha256": null,
+      "sha256": "94311a5e4c060dcc9942e3228f83a73bf499e4d47f026af927f84a4a4a63f1a0",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/realtek.h",
+      "base_sha256": null,
+      "sha256": "8e26dbd0ccae4f8f8c943558f8996ad1e3949390c7957c7275adc3700a8dfe8b",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/dsa/rtl8367rb/rtl8365mb.c",
+      "base_sha256": null,
+      "sha256": "fffb1da847e0dcbf74b1aa18748273241d3a6e2011fc7b5347fea1dcc23911f4",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/Kconfig",
+      "base_sha256": "70b430dacbfca7ccd4fc927b9f2ded5cfab394a4ad450c44f8327b1864dcaf1b",
+      "sha256": "6c1c8173c927cbfebd781e624e5880d2ee8259678fd149c4a3eb011627367a3c",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/Makefile",
+      "base_sha256": "b52da2d99f25444e46b466489343fbe4972caa61cd9c6856cd3d74d998897cc1",
+      "sha256": "2dc912928b805f58a9fb01860b09a829ebdc3ac619f2bb60a4eea75934af565b",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/Makefile",
+      "base_sha256": null,
+      "sha256": "73fcf443684ff98e6979bd5255002b35ee10b866cc1aeec2e97d9fb381348cd3",
+      "mode": 420
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/README",
+      "base_sha256": null,
+      "sha256": "abc726043aad452ed6f43dccbf8673d58f8f35b9b9659550f4fb2c139c52658e",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125.h",
+      "base_sha256": null,
+      "sha256": "91bcb2167b5586f8a5312acd2b60195dde781214ea50990dd55b8019d433d4a6",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_dash.c",
+      "base_sha256": null,
+      "sha256": "acf0dd6eeb6f8c54c97b3c25688c45ca3b87a33c4b304e7f9f76c3a650ba21f9",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_dash.h",
+      "base_sha256": null,
+      "sha256": "ca438ebe8c1ad42f944bb38ccc84ec008996b3c741f569c4247f2f019c5df3e1",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_fiber.c",
+      "base_sha256": null,
+      "sha256": "43659e49daf647f7b5bf76ae9e23f58bb068ea1e8219a7dbb59f57b47edb3aab",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_fiber.h",
+      "base_sha256": null,
+      "sha256": "4ebcdb4e8609003e8aedc2006663811917c90e0c318833b650d77303d86ea43a",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_firmware.c",
+      "base_sha256": null,
+      "sha256": "5cb41be629609ae2c4db41a541fa4a8ad6148fb7b21acdaca6685c0203bb70df",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_firmware.h",
+      "base_sha256": null,
+      "sha256": "52bba42ae8efb3cb8d7dbbe8603a1d7aeed9801b2a7f80eee15cb55c17c7c14b",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_n.c",
+      "base_sha256": null,
+      "sha256": "5d88e78f747d6cb39df3f0c6915cf5df0a7c7473508d9ea2444bc230c6c1a180",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_ptp.c",
+      "base_sha256": null,
+      "sha256": "936ab99d72043b3d1d647982cca84beae840a369608d4e68b9ff8f532ba78186",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_ptp.h",
+      "base_sha256": null,
+      "sha256": "fb203a1af6199e00220962568e78df2c701f66a16bd0245f550a99805c3d940e",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_realwow.h",
+      "base_sha256": null,
+      "sha256": "0b226b0d4f125e55a89a435009f90253be53ee932efad51a701f57e060746b46",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_rss.c",
+      "base_sha256": null,
+      "sha256": "ca225d798e6ad8117e685eac7c3fd1ff0c867036af98fef96bb1e57b44ded139",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/r8125_rss.h",
+      "base_sha256": null,
+      "sha256": "5556519152cd805c53b1dfde09716caac56882fbfee116531caa1dce2bc0f21e",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/rtl_eeprom.c",
+      "base_sha256": null,
+      "sha256": "d73861fb4ff803db97496d04aab2217900e16b6baee2c37ae59de722c26b4a50",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/rtl_eeprom.h",
+      "base_sha256": null,
+      "sha256": "4e6ccbbb8a77850a9854cdfb343cb2a3ea08873673cd84b074fc4f4cce02d8d5",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/rtltool.c",
+      "base_sha256": null,
+      "sha256": "08b79a8089515ed2019ee8c45822223eecc1048df1cbee4df390122e231a5bb0",
+      "mode": 493
+    },
+    {
+      "path": "kernel/drivers/net/ethernet/realtek/r8125/rtltool.h",
+      "base_sha256": null,
+      "sha256": "ba2e73f56ca7ff0840021a50c5ef3648f291903a1c6996620c5a1f94fd0dcba2",
+      "mode": 493
+    },
+    {
+      "path": "kernel/include/net/dsa.h",
+      "base_sha256": "871a2af1aef307a85bf8cce16c5a4994a8a6b269843fd89fc84221259ad85544",
+      "sha256": "d4d85370dc83ec344d11b56b46bd8fd7424c7635c65fe45245ab408cf79a6b09",
+      "mode": 420
+    },
+    {
+      "path": "kernel/net/dsa/Kconfig",
+      "base_sha256": "0fe8ce7b3a4e400fa7ab82d6cd5843ca092f0f3d8e79df430fe4a8ac743bfe3a",
+      "sha256": "46186ca447d22fa44a5d456d760da05e047db55ce18c3ecab88a9a856821c6dc",
+      "mode": 420
+    },
+    {
+      "path": "kernel/net/dsa/Makefile",
+      "base_sha256": "fb0ded5212d7197fdcf5d6b1258a38074a8fa484d150219742569a0a23f73ae6",
+      "sha256": "1cab76766568c8d6241dd0372661e2fc86ff46a412901efae82b59f8a69ee2fa",
+      "mode": 420
+    },
+    {
+      "path": "kernel/net/dsa/dsa.c",
+      "base_sha256": "eaf335890daf5b1cc8b512f50b653d8cc91ad9167c2554d6ca519c4f6cdee80c",
+      "sha256": "3c9b16955b91b994caf694e3806b523004fadad46b368b6a8d33668afb840b2e",
+      "mode": 420
+    },
+    {
+      "path": "kernel/net/dsa/dsa_priv.h",
+      "base_sha256": "1eb6f428792a3e1d626f5143386a60818cd7656bd3ff91300f61223021f9d1c6",
+      "sha256": "105928a697d4fc9c5460ad5342f89e3bd4be02d520f35d0ae2bb08ead5eb15b4",
+      "mode": 420
+    },
+    {
+      "path": "kernel/net/dsa/tag_rtl8_4.c",
+      "base_sha256": null,
+      "sha256": "d4616b84c6d055db16c33fe67d3d50ee44787a94ce2bbe09e013fc0b19df3563",
+      "mode": 420
+    },
+    {
+      "path": "u-boot/arch/arm/dts/rk3566-uart4.dts",
+      "base_sha256": null,
+      "sha256": "87968e8bd800703bcd31089035e947881476215188a75718a94dd5a33c6f9d6a",
+      "mode": 420
+    },
+    {
+      "path": "u-boot/configs/rk3566-uart4.config",
+      "base_sha256": null,
+      "sha256": "a3e0df86a3532ef506dbee4787811d84fc6de77bf46acc61f182577403cadee9",
+      "mode": 420
+    },
+    {
+      "path": "buildroot/package/eudev/S10udev",
+      "base_sha256": "bb734ab26fb7e10afe5c12cfebbed1197ea962217518a0e39bb08d9e82c5f329",
+      "sha256": "4f00e2d39348d874e2574c8b8d6ac83379f7f339776a137aa3047f655a404f04",
+      "mode": 420
+    },
+    {
+      "path": "external/rkscript/S50usbdevice",
+      "base_sha256": "bdeef22c0b6673f940068886f2d80ee401a6ed372ffbcd320f45eaae6f365cfa",
+      "sha256": "57b3a5f2dc1bde85810e6d1cb79748db20b431ca671dc491d0b3a575b388fa79",
+      "mode": 420
+    },
+    {
+      "path": "device/rockchip/common/build.sh",
+      "base_sha256": "852a7d56f49710b80e843fa161f5734e19ffe7ff940d14a1a8fe90eff07db689",
+      "sha256": "352d778f088ad66ddc1200426f1c3864b75c15f10661be0f12c9893a09720b73",
+      "mode": 493
+    },
+    {
+      "path": "device/rockchip/rk356x/BoardConfig-rk3566-tspi-v10.mk",
+      "base_sha256": "ebf156dd732c352d6259f5e1ed19e6715ae01e97a76d91fbca067f7bde0621f2",
+      "sha256": "5c2f9966299a6fd8b436005b5c2c8947d64e6cc76156e0a485dff691e6d200ba",
+      "mode": 493
+    },
+    {
+      "path": "rkbin/RKBOOT/RK3566MINIALL_UART4.ini",
+      "base_sha256": null,
+      "sha256": "8b33398a6f7eb422356ac80274d84bd51d35f706e48c51ff24a243d98db70e13",
+      "mode": 420
+    }
+  ]
+}

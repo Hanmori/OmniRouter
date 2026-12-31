@@ -1,0 +1,5 @@
+obj-$(CONFIG_R8125) += r8125.o
+r8125-y := r8125_n.o rtl_eeprom.o rtltool.o
+ccflags-y += -DCONFIG_SOC_LAN -DCONFIG_R8125_NAPI -DCONFIG_R8125_VLAN
+ccflags-y += -DCONFIG_ASPM -DENABLE_S5WOL -DENABLE_EEE
+ccflags-y += -DENABLE_TX_NO_CLOSE -DENABLE_GIGA_LITE

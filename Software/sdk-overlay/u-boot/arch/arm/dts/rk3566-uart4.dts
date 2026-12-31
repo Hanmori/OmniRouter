@@ -1,0 +1,19 @@
+#include "rk3568-evb.dts"
+
+/ {
+	chosen {
+		stdout-path = &uart4;
+	};
+};
+
+&uart2 {
+	status = "disabled";
+};
+
+&uart4 {
+	clock-frequency = <24000000>;
+	u-boot,dm-spl;
+	/delete-property/ pinctrl-names;
+	/delete-property/ pinctrl-0;
+	status = "okay";
+};
